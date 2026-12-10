@@ -125,6 +125,13 @@ const roadmap = [
 
 const ecosystemLinks = [
   {
+    kicker: "ATUAL · PRODUÇÃO NO TELEGRAM (PÓS-G10)",
+    title: "Amazô do hub + gotas d'água",
+    description: "Evolução ativa em n8n + Supabase CRAG com transcrição de áudio, resumos e Prompt Lab gratuitos.",
+    href: "https://t.me/Amazoagent_bot?start=g10showcase",
+    icon: Sparkles,
+  },
+  {
     kicker: "MVP TÉCNICO / G10",
     title: "Amazô.guia",
     description: "Repositório do agente documental, código e evidências do Challenge G10.",
@@ -207,6 +214,28 @@ export default function Home() {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-[#102b27] text-[#f4f0e6]">
+      <div className="border-b border-[#f0b475]/25 bg-[#081e1c] px-4 py-2.5 text-center text-xs text-[#f4f0e6]/90">
+        <span className="font-semibold text-[#f0b475]">Edição histórica Challenge ONE G10:</span>{" "}
+        a Amazô evoluiu para produção em n8n + Supabase CRAG com gotas d'água gratuitas —{" "}
+        <a
+          className="font-bold text-[#89d7c8] underline underline-offset-2 hover:text-[#b4efe4]"
+          href="https://lidimoura.github.io/amazo-hub-showcase/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver novo showcase oficial
+        </a>{" "}
+        ·{" "}
+        <a
+          className="font-bold text-[#f0b475] underline underline-offset-2 hover:text-[#f8d2a7]"
+          href="https://t.me/Amazoagent_bot?start=g10showcase"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Testar no Telegram (@Amazoagent_bot)
+        </a>
+      </div>
+
       <header className="site-header">
         <a className="brand-lockup" href="#inicio" aria-label="Amazô G10 — início">
           <span className="brand-avatar"><img src={assets.amazoHero} alt="Amazô" /></span>
