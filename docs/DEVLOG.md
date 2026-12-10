@@ -216,3 +216,9 @@ O manifesto técnico ainda informa `ingestion_status: nao_iniciada`, `test_statu
 ### Validação local
 
 `pnpm run check` e `pnpm run build` foram concluídos. A composição foi conferida em desktop (1280×720) e mobile (375×812). O aviso de bundle acima de 500 kB continua registrado como melhoria futura e não bloqueou a compilação.
+
+---
+
+## 2026-12-10 — Redirecionamento para a Amazô G3 (pós-G10)
+
+- Adicionados em `client/src/pages/Home.tsx` um banner discreto no topo e o card correspondente na seção **Ecossistema**, direcionando visitantes da edição histórica do Challenge ONE G10 para a versão ativa da **Amazô do hub** no Telegram (`https://t.me/Amazoagent_bot?start=g10showcase`) e para o novo showcase oficial (`https://lidimoura.github.io/amazo-hub-showcase/`), preservando todas as evidências originais do G10 intactas.
